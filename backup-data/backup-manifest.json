@@ -1,0 +1,30 @@
+{
+  "created": "2025-11-01T16:02:45.924Z",
+  "version": "1.0.0",
+  "description": "ViePropChain Complete Data Backup",
+  "includes": [
+    "Smart contract deployment data",
+    "Contract ABIs and artifacts",
+    "Ganache blockchain data with existing NFTs",
+    "Database schema and models",
+    "Configuration files",
+    "Important scripts"
+  ],
+  "restoration": {
+    "steps": [
+      "1. Run 'node restore-data.js' in the backup directory",
+      "2. Install dependencies with 'npm run install-all'",
+      "3. Configure environment variables (.env files)",
+      "4. Start Ganache with: 'ganache --database.dbPath ./viepropchain/ganache-data-dev'",
+      "5. Start all services with: 'npm run dev'"
+    ]
+  },
+  "structure": {
+    "smart-contracts/": "Contract deployments, ABIs, and build artifacts",
+    "blockchain-data/": "Complete Ganache blockchain state",
+    "configurations/": "Truffle config and package.json files",
+    "database-schema/": "MongoDB models and schema definitions",
+    "scripts/": "Deployment and utility scripts",
+    "restore-data.js": "Automated restoration script"
+  }
+}
